@@ -38,6 +38,7 @@ h1{margin:0;font-size:clamp(32px,9.5vw,60px);line-height:1.05;font-weight:800;le
 
 #go{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(100%,420px);padding:64px 24px;display:grid;justify-items:center;gap:4px;border-radius:50%;background:radial-gradient(closest-side,#010604f2 35%,#010604a8 65%,#01060400);animation:up .9s 1s both;transition:opacity .35s}
 #go.off{opacity:0;pointer-events:none}
+#go[hidden]{display:none}
 #go i{width:18px;height:18px;margin-bottom:22px;border-radius:50%;background:var(--ink);position:relative}
 #go i::after{content:"";position:absolute;inset:-5px;border:2px solid var(--ink);border-radius:50%;animation:ring 1.7s cubic-bezier(.2,.6,.3,1) infinite}
 #go b{font-size:22px;font-weight:800;line-height:1.2}#go small{font-size:14px;color:var(--soft)}
